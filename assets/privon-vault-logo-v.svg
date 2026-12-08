@@ -2,6 +2,8 @@
   <title>Privon Vault logo</title>
   <desc>Stylized letter V with layered offset echo, inside a black circle. White on black, transparent outside the circle.</desc>
   <circle cx="800" cy="800" r="690" fill="#000000"/>
+  <!-- V centered: shifted -82px so its bounding-box center matches the circle center -->
+  <g transform="translate(-82,0)">
   <!-- Layered echo: same V shape, offset down-right, outline only -->
   <polygon points="410,470 600,570 830,920 1090,500 1300,380 900,1170 790,1170"
            fill="none" stroke="#ffffff" stroke-width="8"
@@ -9,4 +11,5 @@
   <!-- Solid V -->
   <polygon points="410,470 600,570 830,920 1090,500 1300,380 900,1170 790,1170"
            fill="#ffffff"/>
+  </g>
 </svg>
