@@ -1,7 +1,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import logoImg from '../assets/Snow-logo-PrivonVault.png';
+import logoImg from '../assets/privon-vault-logo-v.svg';
 
 interface SplashScreenProps {
   onComplete: () => void;

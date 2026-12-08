@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1600" width="1600" height="1600">
+  <title>Privon Vault logo</title>
+  <desc>Stylized letter V with layered offset echo, inside a black circle. White on black, transparent outside the circle.</desc>
+  <circle cx="800" cy="800" r="690" fill="#000000"/>
+  <!-- Layered echo: same V shape, offset down-right, outline only -->
+  <polygon points="410,470 600,570 830,920 1090,500 1300,380 900,1170 790,1170"
+           fill="none" stroke="#ffffff" stroke-width="8"
+           transform="translate(45,45)"/>
+  <!-- Solid V -->
+  <polygon points="410,470 600,570 830,920 1090,500 1300,380 900,1170 790,1170"
+           fill="#ffffff"/>
+</svg>
