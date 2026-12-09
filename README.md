@@ -1,6 +1,9 @@
 
+<p align="center">
+  <img src="assets/privon-vault-logo-v.svg" alt="Privon Vault" width="120" />
+</p>
+
 <div align="center">
-  <img src="assets/Snow-logo-PrivonVault.png" alt="Privon Vault Logo" width="2000px" />
   <h1>Privon Vault</h1>
   <p><strong>All-in-One Privacy.</strong></p>
   <br>

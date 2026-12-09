@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Eye, EyeOff, Loader2, ShieldCheck, Timer, Copy, Check, ChevronRight, Target, ShieldAlert, FolderOpen, RefreshCw, Code2, Download, AlertTriangle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useI18n } from '../locales/i18nContext';
-import logoImg from '../assets/Snow-logo-PrivonVault.png';
+import logoImg from '../assets/privon-vault-logo-v.svg';
 import welcomeImg from '../assets/snow-welcome.png';
 import snowBenefitsImg from '../assets/snow-benefits.png';
 const threatModelVideo = undefined;
