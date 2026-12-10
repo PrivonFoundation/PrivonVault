@@ -61,7 +61,7 @@
     "typescript": "^5.2.2",
     "vite": "^8.2.1",
     "vite-plugin-mkcert": "^2.1.0",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "@xmldom/xmldom": "^0.8.13",
