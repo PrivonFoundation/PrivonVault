@@ -183,7 +183,7 @@ Privon Vault is built on the shoulders of giants. We are deeply grateful for the
 - **[Fontsource](https://fontsource.org/)** — Self-hosted open-source fonts (17 font families)
 
 #### Inspiration
-- **[People Open Standard](https://github.com/ObscuritySecurity/protocol-3305)** — The foundational standard guiding our privacy-first principles
+- **[People Open Standard](https://github.com/PrivonFoundation/POS)** — The foundational standard guiding our privacy-first principles
 
 ---
 
