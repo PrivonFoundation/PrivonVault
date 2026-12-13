@@ -38,7 +38,7 @@ Privon Vault respects the people behind the screen. It's a All-in-One Privacy, c
 
 File names, tags, and metadata are encrypted — not just file contents. It works independently of the operating system, fully sandboxed.
 
-Privon Vault is compliant with the [Protocol-3305](https://github.com/ObscuritySecurity/protocol-3305) and respects all its principles.
+Privon Vault is compliant with the [POS](https://github.com/ObscuritySecurity/protocol-3305) and respects all its principles.
 
 
 ### No Software Is Perfect
